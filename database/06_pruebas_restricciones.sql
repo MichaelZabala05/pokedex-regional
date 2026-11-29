@@ -13,7 +13,8 @@ USE pokedex_nacional;
 SET NAMES utf8mb4;
 
 -- RQ-1 / RQ-4: número nacional repetido. Error: Duplicate entry (uq_pokemon_numero)
-INSERT INTO pokemon (numero_nacional) VALUES (25);
+-- Van todas las columnas obligatorias para que el único problema sea el número 25.
+INSERT INTO pokemon (numero_nacional, id_genero, altura_m, peso_kg) VALUES (25, 3, 0.4, 6.0);
 
 -- RQ-1: cambiar el número nacional. Error: lo detiene el trigger T3
 UPDATE pokemon SET numero_nacional = 9000 WHERE numero_nacional = 25;
@@ -40,7 +41,8 @@ INSERT INTO pokemon_tipo VALUES (6, 1, 2);
 INSERT INTO pokemon_tipo VALUES (25, 13, 2);
 
 -- RQ-10: ataque repetido. Error: Duplicate entry (uq_ataque_nombre)
-INSERT INTO ataque (nombre_ataque) VALUES ('Tacleada');
+-- Van todas las columnas obligatorias para que el único problema sea el nombre.
+INSERT INTO ataque (nombre_ataque, id_tipo, id_categoria, poder, precision_ataque) VALUES ('Tacleada', 1, 1, 40, 100);
 
 -- RQ-14: color que no es Normal ni Shiny. Error: Check constraint is violated
 INSERT INTO variante_color (id_pokemon, tipo_color) VALUES (25, 'Dorado');

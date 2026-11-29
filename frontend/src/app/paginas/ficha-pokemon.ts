@@ -352,14 +352,15 @@ export class FichaPokemonPagina implements OnInit {
     const f = this.ficha();
     if (!f) return [];
     const imagenes = f.variantes.reduce((total, v) => total + v.imagenes.length, 0);
+    const n = (k: number, uno: string, varios: string) => `${k} ${k === 1 ? uno : varios}`;
     const d = [
-      `${f.nombres.length} nombres (en ${f.nombres.map((n) => n.nombre_idioma).join(', ')})`,
-      `${f.tipos.length} tipo(s): ${f.tipos.map((t) => t.nombre_tipo).join(' / ')}`,
-      `${f.ataques.length} ataques asignados`,
-      `${f.habilidades.length} habilidades asignadas`,
-      `${f.variantes.length} variantes de color con ${imagenes} imágenes`,
-      `Su número en ${f.pokedex_regionales.length} Pokédex regionales`,
-    ];
+      `${n(f.nombres.length, 'nombre', 'nombres')}: ${f.nombres.map((x) => x.nombre_idioma).join(', ')}`,
+      `${n(f.tipos.length, 'tipo', 'tipos')}: ${f.tipos.map((t) => t.nombre_tipo).join(' / ')}`,
+      f.ataques.length ? n(f.ataques.length, 'ataque asignado', 'ataques asignados') : '',
+      f.habilidades.length ? n(f.habilidades.length, 'habilidad asignada', 'habilidades asignadas') : '',
+      `${n(f.variantes.length, 'variante de color', 'variantes de color')}` + (imagenes ? ` con ${n(imagenes, 'imagen', 'imágenes')}` : ''),
+      f.pokedex_regionales.length ? `Su número en ${n(f.pokedex_regionales.length, 'Pokédex regional', 'Pokédex regionales')}` : '',
+    ].filter(Boolean);
     if (f.evoluciones.length > 1) d.push('Sus vínculos en la cadena evolutiva');
     return d;
   });

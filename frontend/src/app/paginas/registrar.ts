@@ -100,7 +100,7 @@ import { formatoNumero } from '../core/colores-tipo';
     .columnas.una { grid-template-columns: minmax(0, 680px); }
     form { display: grid; gap: .9rem; }
     h2 { margin-bottom: .25rem; }
-    .dos { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    .dos { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; align-items: start; }
     .area { min-height: 96px; resize: vertical; }
     .nota { margin: -.25rem 0 0; color: var(--tinta-2); font-size: .9375rem; }
     .ayuda { color: var(--tinta-2); font-weight: 400; font-size: .8125rem; }
