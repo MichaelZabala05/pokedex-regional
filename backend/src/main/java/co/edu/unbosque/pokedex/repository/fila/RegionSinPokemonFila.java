@@ -1,0 +1,12 @@
+package co.edu.unbosque.pokedex.repository.fila;
+
+/**
+ * Consulta 8: región sin Pokémon asignados.
+ * Proyección de Spring Data: cada getter corresponde a un ALIAS del SELECT
+ * nativo (getNombreTipo() <- "AS nombreTipo"). Jackson la convierte a
+ * JSON en snake_case (nombre_tipo), que es lo que espera Angular.
+ */
+public interface RegionSinPokemonFila {
+    Integer getIdRegion();
+    String getNombreRegion();
+}

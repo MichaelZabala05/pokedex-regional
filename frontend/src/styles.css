@@ -1,0 +1,143 @@
+/* Tipografías instaladas con npm (@fontsource): no se descargan de internet.
+   Chakra Petch: títulos, números y navegación (aspecto de dispositivo).
+   Outfit: texto corrido. */
+@import '@fontsource/chakra-petch/500.css';
+@import '@fontsource/chakra-petch/600.css';
+@import '@fontsource/chakra-petch/700.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/500.css';
+@import '@fontsource/outfit/600.css';
+
+/* Concepto: la Pokédex como dispositivo. La barra superior es la carcasa
+   roja y el contenido es la pantalla clara. El color fuerte lo ponen los
+   tipos de cada Pokémon. */
+:root {
+  --carcasa: #c8102e;
+  --carcasa-oscura: #8a0b20;
+  --lente: #1f8ef1;
+  --grafito: #222b35;
+
+  --pantalla: #edf1f4;
+  --superficie: #ffffff;
+  --superficie-2: #f5f7f9;
+  --borde: #d6dde3;
+  --tinta: #17212b;
+  --tinta-2: #56636f;
+  --peligro: #b3261e;
+  --ok: #1d6b3a;
+
+  --fuente-titulo: 'Chakra Petch', system-ui, sans-serif;
+  --fuente-texto: 'Outfit', system-ui, sans-serif;
+
+  --r-chico: 6px;
+  --r: 12px;
+  --r-grande: 22px;
+  --nav-movil: 64px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--tinta);
+  background: var(--pantalla);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { font-family: var(--fuente-titulo); font-weight: 700; line-height: 1.1; margin: 0 0 .5rem; letter-spacing: -.01em; }
+h2 { font-size: 1.375rem; }
+h3 { font-size: 1.0625rem; }
+
+a { color: inherit; }
+button { font-family: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--lente); outline-offset: 2px; }
+
+/* Números de la Pokédex: misma letra de los títulos, con cifras parejas */
+.numero { font-family: var(--fuente-titulo); font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.contenedor { max-width: 1200px; margin: 0 auto; padding: 1.75rem 16px 3rem; }
+
+/* Encabezado de cada página */
+.titulo-seccion { display: flex; align-items: flex-end; gap: .5rem 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.titulo-seccion h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+.titulo-seccion p { margin: 0 0 .35rem; color: var(--tinta-2); }
+
+/* Panel blanco reutilizable */
+.panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-grande); padding: clamp(1rem, 2.5vw, 1.5rem); }
+
+/* Campos */
+.campo {
+  width: 100%; min-height: 44px;
+  padding: .6rem .9rem;
+  border-radius: var(--r);
+  border: 1px solid var(--borde);
+  background: var(--superficie-2);
+  font: inherit; color: var(--tinta);
+}
+.campo:focus { outline: none; border-color: var(--lente); background: var(--superficie); box-shadow: 0 0 0 3px rgba(31, 142, 241, .18); }
+label { display: grid; gap: .35rem; font-weight: 500; font-size: .9375rem; }
+
+/* Botones */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  min-height: 44px; padding: .55rem 1.15rem;
+  border: 0; border-radius: var(--r);
+  background: var(--carcasa); color: #fff;
+  font-family: var(--fuente-titulo); font-weight: 600; font-size: 1rem; text-decoration: none;
+  transition: background .15s;
+}
+.boton:hover { background: var(--carcasa-oscura); }
+.boton:disabled { opacity: .45; cursor: not-allowed; }
+.boton.secundario { background: var(--superficie); color: var(--tinta); border: 1px solid var(--borde); }
+.boton.secundario:hover { border-color: var(--tinta-2); }
+.boton.oscuro { background: var(--grafito); }
+
+/* Selector de opciones tipo "píldora" (regiones, filtros, pestañas) */
+.opciones { display: flex; flex-wrap: wrap; gap: .4rem; }
+.opciones button {
+  min-height: 38px; padding: .35rem .85rem;
+  border: 1px solid var(--borde); border-radius: 999px;
+  background: var(--superficie); color: var(--tinta); font-weight: 500; font-size: .9375rem;
+}
+.opciones button:hover { border-color: var(--tinta-2); }
+.opciones button.activo { background: var(--grafito); border-color: var(--grafito); color: #fff; }
+.opciones .numero { font-size: .8125rem; opacity: .7; margin-left: .35rem; }
+
+/* Insignia de tipo */
+.tipo {
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .2rem .65rem; border-radius: var(--r-chico);
+  color: #fff; font-family: var(--fuente-titulo); font-weight: 600; font-size: .875rem;
+}
+.tipo.secundario { background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.18) 0 4px, transparent 4px 8px); }
+.tipo small { font-weight: 500; opacity: .85; font-size: .75rem; }
+
+/* Rejilla de Pokémon */
+.rejilla { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(164px, 1fr)); }
+
+.estado { color: var(--tinta-2); text-align: center; padding: 2.5rem 0; }
+.error { background: #fdecea; color: #8a1c14; padding: .75rem 1rem; border-radius: var(--r); border: 1px solid #f4c7c1; }
+.exito { background: #e6f4ea; color: var(--ok); padding: .75rem 1rem; border-radius: var(--r); border: 1px solid #c3e3cc; }
+
+/* Tablas */
+.tabla { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.tabla th, .tabla td { padding: .6rem .5rem; border-bottom: 1px solid var(--borde); text-align: left; }
+.tabla th { font-family: var(--fuente-titulo); font-weight: 600; color: var(--tinta-2); font-size: .875rem; }
+.tabla tbody tr:hover { background: var(--superficie-2); }
+.tabla tr.clic { cursor: pointer; }
+.tabla .num { text-align: right; }
+.tabla-scroll { overflow-x: auto; }
+
+@media (max-width: 760px) {
+  /* espacio para la barra de navegación inferior en celular */
+  body { padding-bottom: calc(var(--nav-movil) + env(safe-area-inset-bottom)); }
+  .contenedor { padding-top: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

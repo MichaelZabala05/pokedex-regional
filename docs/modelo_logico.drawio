@@ -1,0 +1,1142 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="modelo-er" name="Modelo E-R">
+    <mxGraphModel dx="1359" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2540" pageHeight="1260" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" parent="1" style="text;html=1;fontSize=20;align=left;verticalAlign=top;" value="&lt;b&gt;Pokédex Regional — Modelo lógico relacional&lt;/b&gt;&lt;br&gt;&lt;font style=&amp;quot;font-size:12px&amp;quot;&gt;22 relaciones en 3FN · claves primarias, foráneas y candidatas · tablas intermedias de las N:M · sin tipos del motor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="900" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="t_idioma" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="idioma" vertex="1">
+          <mxGeometry height="108" width="350" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_idioma_id_idioma" parent="t_idioma" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_idioma_id_idioma_k" parent="r_idioma_id_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_idioma_id_idioma_n" parent="r_idioma_id_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_idioma" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_idioma_nombre_idioma" parent="t_idioma" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_idioma_nombre_idioma_k" parent="r_idioma_nombre_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_idioma_nombre_idioma_n" parent="r_idioma_nombre_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_idioma" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_idioma_codigo_idioma" parent="t_idioma" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_idioma_codigo_idioma_k" parent="r_idioma_codigo_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_idioma_codigo_idioma_n" parent="r_idioma_codigo_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="codigo_idioma" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_significado_nombre" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontSize=13;" value="significado_nombre" vertex="1">
+          <mxGeometry height="134" width="350" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_significado" parent="t_significado_nombre" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_significado_k" parent="r_significado_nombre_id_significado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_significado_n" parent="r_significado_nombre_id_significado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_significado" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_nombre" parent="t_significado_nombre" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_nombre_k" parent="r_significado_nombre_id_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK,UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_id_nombre_n" parent="r_significado_nombre_id_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_nombre" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_significado" parent="t_significado_nombre" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_significado_nombre_significado_k" parent="r_significado_nombre_significado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_significado_n" parent="r_significado_nombre_significado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="significado" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_origen_etimologico" parent="t_significado_nombre" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_significado_nombre_origen_etimologico_k" parent="r_significado_nombre_origen_etimologico" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_significado_nombre_origen_etimologico_n" parent="r_significado_nombre_origen_etimologico" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="origen_etimologico" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_subregion" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="subregion" vertex="1">
+          <mxGeometry height="108" width="350" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="r_subregion_id_subregion" parent="t_subregion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_subregion_id_subregion_k" parent="r_subregion_id_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_subregion_id_subregion_n" parent="r_subregion_id_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_subregion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_subregion_id_region" parent="t_subregion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_subregion_id_region_k" parent="r_subregion_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_subregion_id_region_n" parent="r_subregion_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_region" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_subregion_nombre_subregion" parent="t_subregion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_subregion_nombre_subregion_k" parent="r_subregion_nombre_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_subregion_nombre_subregion_n" parent="r_subregion_nombre_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_subregion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_auditoria_borrado" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;fontSize=13;" value="auditoria_borrado" vertex="1">
+          <mxGeometry height="186" width="350" x="2140" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_auditoria" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_auditoria_k" parent="r_auditoria_borrado_id_auditoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_auditoria_n" parent="r_auditoria_borrado_id_auditoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_auditoria" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_tabla_afectada" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_tabla_afectada_k" parent="r_auditoria_borrado_tabla_afectada" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_tabla_afectada_n" parent="r_auditoria_borrado_tabla_afectada" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="tabla_afectada" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_registro" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_registro_k" parent="r_auditoria_borrado_id_registro" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_id_registro_n" parent="r_auditoria_borrado_id_registro" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_registro" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_detalle" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_detalle_k" parent="r_auditoria_borrado_detalle" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_detalle_n" parent="r_auditoria_borrado_detalle" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="detalle" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_usuario" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_usuario_k" parent="r_auditoria_borrado_usuario" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_usuario_n" parent="r_auditoria_borrado_usuario" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="usuario" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_fecha_borrado" parent="t_auditoria_borrado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_fecha_borrado_k" parent="r_auditoria_borrado_fecha_borrado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_auditoria_borrado_fecha_borrado_n" parent="r_auditoria_borrado_fecha_borrado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="fecha_borrado" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_nombre_pokemon" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontSize=13;" value="nombre_pokemon" vertex="1">
+          <mxGeometry height="134" width="350" x="460" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_nombre" parent="t_nombre_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_nombre_k" parent="r_nombre_pokemon_id_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_nombre_n" parent="r_nombre_pokemon_id_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_nombre" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_pokemon" parent="t_nombre_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_pokemon_k" parent="r_nombre_pokemon_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK1" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_pokemon_n" parent="r_nombre_pokemon_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_idioma" parent="t_nombre_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_idioma_k" parent="r_nombre_pokemon_id_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK2" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_id_idioma_n" parent="r_nombre_pokemon_id_idioma" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_idioma" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_nombre" parent="t_nombre_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_nombre_k" parent="r_nombre_pokemon_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="+6" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_nombre_pokemon_nombre_n" parent="r_nombre_pokemon_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon_subregion" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontSize=13;dashed=1;" value="pokemon_subregion" vertex="1">
+          <mxGeometry height="82" width="350" x="460" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_pokemon" parent="t_pokemon_subregion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_pokemon_k" parent="r_pokemon_subregion_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_pokemon_n" parent="r_pokemon_subregion_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_subregion" parent="t_pokemon_subregion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_subregion_k" parent="r_pokemon_subregion_id_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_subregion_id_subregion_n" parent="r_pokemon_subregion_id_subregion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_subregion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_genero" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="genero" vertex="1">
+          <mxGeometry height="108" width="350" x="880" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_genero_id_genero" parent="t_genero" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_genero_id_genero_k" parent="r_genero_id_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_genero_id_genero_n" parent="r_genero_id_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_genero" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_genero_nombre_genero" parent="t_genero" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_genero_nombre_genero_k" parent="r_genero_nombre_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_genero_nombre_genero_n" parent="r_genero_nombre_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_genero" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_genero_descripcion" parent="t_genero" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_genero_descripcion_k" parent="r_genero_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_genero_descripcion_n" parent="r_genero_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="descripcion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;swimlaneFillColor=#ffffff;fontSize=13;strokeWidth=2;" value="pokemon" vertex="1">
+          <mxGeometry height="212" width="350" x="880" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_id_pokemon" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_id_pokemon_k" parent="r_pokemon_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_id_pokemon_n" parent="r_pokemon_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_numero_nacional" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_numero_nacional_k" parent="r_pokemon_numero_nacional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_numero_nacional_n" parent="r_pokemon_numero_nacional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="numero_nacional" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_id_genero" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_id_genero_k" parent="r_pokemon_id_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_id_genero_n" parent="r_pokemon_id_genero" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_genero" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_altura_m" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_altura_m_k" parent="r_pokemon_altura_m" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_altura_m_n" parent="r_pokemon_altura_m" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="altura_m" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_peso_kg" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_peso_kg_k" parent="r_pokemon_peso_kg" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_peso_kg_n" parent="r_pokemon_peso_kg" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="peso_kg" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_descripcion" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_descripcion_k" parent="r_pokemon_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_descripcion_n" parent="r_pokemon_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="descripcion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_fecha_registro" parent="t_pokemon" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#b85450;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_fecha_registro_k" parent="r_pokemon_fecha_registro" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_fecha_registro_n" parent="r_pokemon_fecha_registro" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="fecha_registro" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_variante_color" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontSize=13;" value="variante_color" vertex="1">
+          <mxGeometry height="134" width="350" x="880" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="r_variante_color_id_variante" parent="t_variante_color" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_variante_color_id_variante_k" parent="r_variante_color_id_variante" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_id_variante_n" parent="r_variante_color_id_variante" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_variante" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_id_pokemon" parent="t_variante_color" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_variante_color_id_pokemon_k" parent="r_variante_color_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_id_pokemon_n" parent="r_variante_color_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_tipo_color" parent="t_variante_color" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_variante_color_tipo_color_k" parent="r_variante_color_tipo_color" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_tipo_color_n" parent="r_variante_color_tipo_color" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="tipo_color" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_disponible" parent="t_variante_color" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_variante_color_disponible_k" parent="r_variante_color_disponible" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_variante_color_disponible_n" parent="r_variante_color_disponible" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="disponible" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_imagen" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontSize=13;" value="imagen" vertex="1">
+          <mxGeometry height="134" width="350" x="880" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="r_imagen_id_imagen" parent="t_imagen" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_imagen_id_imagen_k" parent="r_imagen_id_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_id_imagen_n" parent="r_imagen_id_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_imagen" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_id_variante" parent="t_imagen" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_imagen_id_variante_k" parent="r_imagen_id_variante" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_id_variante_n" parent="r_imagen_id_variante" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_variante" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_url_imagen" parent="t_imagen" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_imagen_url_imagen_k" parent="r_imagen_url_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_url_imagen_n" parent="r_imagen_url_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="url_imagen" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_formato_imagen" parent="t_imagen" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_imagen_formato_imagen_k" parent="r_imagen_formato_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_imagen_formato_imagen_n" parent="r_imagen_formato_imagen" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="formato_imagen" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_region" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="region" vertex="1">
+          <mxGeometry height="82" width="350" x="880" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="r_region_id_region" parent="t_region" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_region_id_region_k" parent="r_region_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_region_id_region_n" parent="r_region_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_region" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_region_nombre_region" parent="t_region" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_region_nombre_region_k" parent="r_region_nombre_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_region_nombre_region_n" parent="r_region_nombre_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_region" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon_tipo" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontSize=13;dashed=1;" value="pokemon_tipo" vertex="1">
+          <mxGeometry height="108" width="350" x="1300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_pokemon" parent="t_pokemon_tipo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_pokemon_k" parent="r_pokemon_tipo_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_pokemon_n" parent="r_pokemon_tipo_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_tipo" parent="t_pokemon_tipo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_tipo_k" parent="r_pokemon_tipo_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_id_tipo_n" parent="r_pokemon_tipo_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_tipo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_posicion_tipo" parent="t_pokemon_tipo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_posicion_tipo_k" parent="r_pokemon_tipo_posicion_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_tipo_posicion_tipo_n" parent="r_pokemon_tipo_posicion_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="posicion_tipo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon_ataque" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontSize=13;dashed=1;" value="pokemon_ataque" vertex="1">
+          <mxGeometry height="82" width="350" x="1300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_pokemon" parent="t_pokemon_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_pokemon_k" parent="r_pokemon_ataque_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_pokemon_n" parent="r_pokemon_ataque_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_ataque" parent="t_pokemon_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_ataque_k" parent="r_pokemon_ataque_id_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_ataque_id_ataque_n" parent="r_pokemon_ataque_id_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_ataque" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon_habilidad" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontSize=13;dashed=1;" value="pokemon_habilidad" vertex="1">
+          <mxGeometry height="108" width="350" x="1300" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_pokemon" parent="t_pokemon_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_pokemon_k" parent="r_pokemon_habilidad_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_pokemon_n" parent="r_pokemon_habilidad_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_habilidad" parent="t_pokemon_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_habilidad_k" parent="r_pokemon_habilidad_id_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_id_habilidad_n" parent="r_pokemon_habilidad_id_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_habilidad" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_es_oculta" parent="t_pokemon_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_es_oculta_k" parent="r_pokemon_habilidad_es_oculta" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_habilidad_es_oculta_n" parent="r_pokemon_habilidad_es_oculta" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="es_oculta" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_evolucion" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontSize=13;" value="evolucion" vertex="1">
+          <mxGeometry height="160" width="350" x="1300" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_id_evolucion" parent="t_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_id_evolucion_k" parent="r_evolucion_id_evolucion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_evolucion_n" parent="r_evolucion_id_evolucion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_evolucion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_base" parent="t_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_base_k" parent="r_evolucion_id_pokemon_base" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK1" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_base_n" parent="r_evolucion_id_pokemon_base" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon_base" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_evolucion" parent="t_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_evolucion_k" parent="r_evolucion_id_pokemon_evolucion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK2,UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_pokemon_evolucion_n" parent="r_evolucion_id_pokemon_evolucion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon_evolucion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_metodo" parent="t_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_id_metodo_k" parent="r_evolucion_id_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK3" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_id_metodo_n" parent="r_evolucion_id_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_metodo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_nivel_minimo" parent="t_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="r_evolucion_nivel_minimo_k" parent="r_evolucion_nivel_minimo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_evolucion_nivel_minimo_n" parent="r_evolucion_nivel_minimo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nivel_minimo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokemon_pokedex_regional" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontSize=13;dashed=1;" value="pokemon_pokedex_regional" vertex="1">
+          <mxGeometry height="108" width="350" x="1300" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokemon" parent="t_pokemon_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokemon_k" parent="r_pokemon_pokedex_regional_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokemon_n" parent="r_pokemon_pokedex_regional_id_pokemon" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokemon" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokedex_regional" parent="t_pokemon_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokedex_regional_k" parent="r_pokemon_pokedex_regional_id_pokedex_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK,FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_id_pokedex_regional_n" parent="r_pokemon_pokedex_regional_id_pokedex_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokedex_regional" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_numero_regional" parent="t_pokemon_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#d6b656;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_numero_regional_k" parent="r_pokemon_pokedex_regional_numero_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokemon_pokedex_regional_numero_regional_n" parent="r_pokemon_pokedex_regional_numero_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="numero_regional" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_tipo" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="tipo" vertex="1">
+          <mxGeometry height="82" width="350" x="1720" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tipo_id_tipo" parent="t_tipo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tipo_id_tipo_k" parent="r_tipo_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_tipo_id_tipo_n" parent="r_tipo_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_tipo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_tipo_nombre_tipo" parent="t_tipo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tipo_nombre_tipo_k" parent="r_tipo_nombre_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_tipo_nombre_tipo_n" parent="r_tipo_nombre_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_tipo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_ataque" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="ataque" vertex="1">
+          <mxGeometry height="186" width="350" x="1720" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_id_ataque" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_id_ataque_k" parent="r_ataque_id_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_id_ataque_n" parent="r_ataque_id_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_ataque" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_nombre_ataque" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_nombre_ataque_k" parent="r_ataque_nombre_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_nombre_ataque_n" parent="r_ataque_nombre_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_ataque" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_id_tipo" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_id_tipo_k" parent="r_ataque_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK1" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_id_tipo_n" parent="r_ataque_id_tipo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_tipo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_id_categoria" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_id_categoria_k" parent="r_ataque_id_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK2" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_id_categoria_n" parent="r_ataque_id_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_categoria" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_poder" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_poder_k" parent="r_ataque_poder" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_poder_n" parent="r_ataque_poder" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="poder" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_precision_ataque" parent="t_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ataque_precision_ataque_k" parent="r_ataque_precision_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_ataque_precision_ataque_n" parent="r_ataque_precision_ataque" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="precision_ataque" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_categoria_ataque" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="categoria_ataque" vertex="1">
+          <mxGeometry height="82" width="350" x="1720" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="r_categoria_ataque_id_categoria" parent="t_categoria_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_categoria_ataque_id_categoria_k" parent="r_categoria_ataque_id_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_categoria_ataque_id_categoria_n" parent="r_categoria_ataque_id_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_categoria" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_categoria_ataque_nombre_categoria" parent="t_categoria_ataque" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_categoria_ataque_nombre_categoria_k" parent="r_categoria_ataque_nombre_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_categoria_ataque_nombre_categoria_n" parent="r_categoria_ataque_nombre_categoria" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_categoria" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_habilidad" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="habilidad" vertex="1">
+          <mxGeometry height="108" width="350" x="1720" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="r_habilidad_id_habilidad" parent="t_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_habilidad_id_habilidad_k" parent="r_habilidad_id_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_habilidad_id_habilidad_n" parent="r_habilidad_id_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_habilidad" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_habilidad_nombre_habilidad" parent="t_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_habilidad_nombre_habilidad_k" parent="r_habilidad_nombre_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_habilidad_nombre_habilidad_n" parent="r_habilidad_nombre_habilidad" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_habilidad" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_habilidad_descripcion" parent="t_habilidad" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_habilidad_descripcion_k" parent="r_habilidad_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_habilidad_descripcion_n" parent="r_habilidad_descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="descripcion" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_metodo_evolucion" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="metodo_evolucion" vertex="1">
+          <mxGeometry height="82" width="350" x="1720" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_id_metodo" parent="t_metodo_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_id_metodo_k" parent="r_metodo_evolucion_id_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_id_metodo_n" parent="r_metodo_evolucion_id_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_metodo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_nombre_metodo" parent="t_metodo_evolucion" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_nombre_metodo_k" parent="r_metodo_evolucion_nombre_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_metodo_evolucion_nombre_metodo_n" parent="r_metodo_evolucion_nombre_metodo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_metodo" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pokedex_regional" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontSize=13;" value="pokedex_regional" vertex="1">
+          <mxGeometry height="108" width="350" x="1720" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_pokedex_regional" parent="t_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_pokedex_regional_k" parent="r_pokedex_regional_id_pokedex_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="PK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_pokedex_regional_n" parent="r_pokedex_regional_id_pokedex_regional" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_pokedex_regional" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_region" parent="t_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_region_k" parent="r_pokedex_regional_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="FK" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokedex_regional_id_region_n" parent="r_pokedex_regional_id_region" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="id_region" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokedex_regional_nombre_pokedex" parent="t_pokedex_regional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pokedex_regional_nombre_pokedex_k" parent="r_pokedex_regional_nombre_pokedex" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;" value="UQ" vertex="1">
+          <mxGeometry height="26" width="64" as="geometry">
+            <mxRectangle height="26" width="64" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pokedex_regional_nombre_pokedex_n" parent="r_pokedex_regional_nombre_pokedex" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=12;" value="nombre_pokedex" vertex="1">
+          <mxGeometry height="26" width="286" x="64" as="geometry">
+            <mxRectangle height="26" width="286" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="r_idioma_id_idioma" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_nombre_pokemon_id_idioma" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="r_nombre_pokemon_id_nombre" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_significado_nombre_id_nombre" value="1:1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_nombre_pokemon_id_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_subregion_id_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="r_subregion_id_subregion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_subregion_id_subregion" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="r_region_id_region" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_subregion" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="t_genero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="t_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;startSize=10;endSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_variante_color" value="máx. 2 (Normal y Shiny)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="t_variante_color" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_imagen" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_tipo_id_pokemon" value="1 o 2 tipos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="r_tipo_id_tipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_tipo_id_tipo" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_ataque_id_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="r_ataque_id_ataque" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_ataque_id_ataque" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="t_tipo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_ataque" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="t_categoria_ataque" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#555555;" target="t_ataque" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_habilidad_id_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="r_habilidad_id_habilidad" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_habilidad_id_habilidad" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_evolucion_id_pokemon_base" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_evolucion_id_pokemon_evolucion" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="r_metodo_evolucion_id_metodo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_evolucion_id_metodo" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="r_pokemon_id_pokemon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_pokedex_regional_id_pokemon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="r_pokedex_regional_id_pokedex_regional" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokemon_pokedex_regional_id_pokedex_regional" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="r_region_id_region" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;labelBackgroundColor=#ffffff;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#555555;" target="r_pokedex_regional_id_region" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="leyenda" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;arcSize=4;" value="&lt;b&gt;Leyenda&lt;/b&gt;&lt;br&gt;PK = clave primaria (subrayada) · FK = clave foránea&lt;br&gt;UQ = clave candidata (alterna)&lt;br&gt;Rojo = entidad central · Azul = entidad dependiente&lt;br&gt;Verde = catálogo · Amarillo punteado = tabla puente N:M&lt;br&gt;Morado = auditoría (sin FK a propósito)&lt;br&gt;&lt;br&gt;&lt;b&gt;Cardinalidad (pata de gallo)&lt;/b&gt;&lt;br&gt;| = uno obligatorio · o| = cero o uno&lt;br&gt;o&amp;lt; = cero o muchos · |&amp;lt; = uno o muchos" vertex="1">
+          <mxGeometry height="230" width="360" x="2140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="reglas" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#ffffff;strokeColor=#999999;fontSize=11;arcSize=3;" value="&lt;b&gt;Del modelo conceptual al lógico&lt;/b&gt;&lt;br&gt;• Cada entidad fuerte → una relación con su PK sustituta (id_...).&lt;br&gt;• Cada 1:N → la PK del lado 1 viaja como FK al lado N&lt;br&gt;&amp;nbsp;&amp;nbsp;(ej. genero → pokemon.id_genero).&lt;br&gt;• Cada N:M → tabla intermedia con PK compuesta por las dos FK:&lt;br&gt;&amp;nbsp;&amp;nbsp;pokemon_tipo, pokemon_ataque, pokemon_habilidad,&lt;br&gt;&amp;nbsp;&amp;nbsp;pokemon_pokedex_regional, pokemon_subregion.&lt;br&gt;• Atributos de la relación viajan a la tabla intermedia&lt;br&gt;&amp;nbsp;&amp;nbsp;(posicion_tipo, es_oculta, numero_regional).&lt;br&gt;• 1:1 nombre–significado → FK con UNIQUE en significado_nombre.&lt;br&gt;• Relación recursiva &#39;evoluciona a&#39; → tabla evolucion con&lt;br&gt;&amp;nbsp;&amp;nbsp;dos FK a pokemon (base y evolución) + FK al método.&lt;br&gt;• Atributos multivaluados (nombres por idioma, variantes,&lt;br&gt;&amp;nbsp;&amp;nbsp;imágenes) → tablas propias (1FN).&lt;br&gt;&lt;br&gt;&lt;b&gt;Pokémon ↔ Región (N:M)&lt;/b&gt;&lt;br&gt;No se guarda una tabla pokemon_region: se deriva por&lt;br&gt;pokemon_pokedex_regional → pokedex_regional → region&lt;br&gt;(vista vw_pokemon_region). Guardarla sería un dato&lt;br&gt;repetido que podría contradecir las Pokédex." vertex="1">
+          <mxGeometry height="560" width="360" x="2140" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

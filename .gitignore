@@ -1,0 +1,9 @@
+# Credenciales: nunca al repositorio
+backend/.env
+database/usuario_app.sql
+
+# Dependencias y compilados
+node_modules/
+frontend/dist/
+frontend/.angular/
+backend/target/
